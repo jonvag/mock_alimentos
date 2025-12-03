@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Arepa Rellena (Reina Pepiada)",
+    "price": 8.50,
+    "ingredients": "Masa de maíz precocida, aguacate, pollo desmenuzado y mayonesa.",
+    "category": "Especialidades Venezolanas",
+    "description": "La reina de las arepas. Relleno cremoso de pollo y aguacate, un clásico irresistible.",
+    "image_url": "https://example.com/images/reina_pepiada.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Hamburguesa Clásica Americana",
+    "price": 10.99,
+    "ingredients": "200g de carne de res, queso cheddar, lechuga, tomate, cebolla, pepinillos y salsa de la casa en pan brioche.",
+    "category": "Hamburguesas",
+    "description": "La favorita de siempre, jugosa y con todos los vegetales frescos.",
+    "image_url": "https://example.com/images/hamburguesa_clasica.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Pizza Margarita (Mediana)",
+    "price": 12.50,
+    "ingredients": "Masa de pizza, salsa de tomate San Marzano, mozzarella fresca y hojas de albahaca.",
+    "category": "Pizzas",
+    "description": "Simpleza y sabor en su máxima expresión. Clásica italiana.",
+    "image_url": "https://example.com/images/pizza_margarita.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Cachapa con Queso de Mano",
+    "price": 9.99,
+    "ingredients": "Torta de maíz tierno dulce, rellena generosamente con queso de mano artesanal.",
+    "category": "Cachapas",
+    "description": "El sabor tradicional venezolano: dulce y salado en perfecta armonía.",
+    "image_url": "https://example.com/images/cachapa_queso.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Hamburguesa BBQ Bacon",
+    "price": 13.99,
+    "ingredients": "200g de carne de res, queso Monterey Jack, tiras de bacon crujiente y salsa BBQ ahumada.",
+    "category": "Hamburguesas",
+    "description": "Una explosión de sabor ahumado y dulce. Ideal para amantes del bacon.",
+    "image_url": "https://example.com/images/hamburguesa_bbq.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Pizza Pepperoni (Grande)",
+    "price": 18.99,
+    "ingredients": "Masa de pizza, salsa de tomate, abundante mozzarella y rodajas de pepperoni picante.",
+    "category": "Pizzas",
+    "description": "La pizza más popular, con un toque de sabor especiado.",
+    "image_url": "https://example.com/images/pizza_pepperoni.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Cachapa con Pernil",
+    "price": 14.50,
+    "ingredients": "Torta de maíz tierno, rellena de pernil (cerdo asado) desmenuzado y queso llanero.",
+    "category": "Cachapas",
+    "description": "Una cachapa gourmet con el sabor inigualable del pernil tierno.",
+    "image_url": "https://example.com/images/cachapa_pernil.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Hamburguesa Doble Queso y Cebolla",
+    "price": 15.50,
+    "ingredients": "Dos patties de carne de 150g, doble capa de queso americano, cebolla caramelizada y salsa especial.",
+    "category": "Hamburguesas",
+    "description": "Para los que tienen gran apetito. Doble carne, doble sabor.",
+    "image_url": "https://example.com/images/hamburguesa_doble.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Pizza Vegetariana (Mediana)",
+    "price": 14.99,
+    "ingredients": "Masa integral, salsa, mozzarella, champiñones, pimientos, cebolla morada, aceitunas negras y brócoli.",
+    "category": "Pizzas",
+    "description": "Una opción fresca y llena de vegetales de temporada.",
+    "image_url": "https://example.com/images/pizza_vegetariana.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Cachapa con Pollo Mechado",
+    "price": 12.99,
+    "ingredients": "Torta de maíz tierno, queso de mano, y pollo desmechado guisado.",
+    "category": "Cachapas",
+    "description": "Una alternativa deliciosa con la jugosidad del pollo sazonado.",
+    "image_url": "https://example.com/images/cachapa_pollo.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Hamburguesa de Pollo Crispy",
+    "price": 11.50,
+    "ingredients": "Pechuga de pollo crujiente empanizada, aderezo ranch, lechuga y tomate en pan de papa.",
+    "category": "Hamburguesas",
+    "description": "Crujiente por fuera, jugosa por dentro. Una opción más ligera.",
+    "image_url": "https://example.com/images/hamburguesa_pollo.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Pizza Hawaiana (Grande)",
+    "price": 17.50,
+    "ingredients": "Salsa de tomate, mozzarella, jamón cocido de alta calidad y trozos de piña en almíbar.",
+    "category": "Pizzas",
+    "description": "El debate eterno: dulce y salado en una pizza.",
+    "image_url": "https://example.com/images/pizza_hawaiana.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Cachapa Mixta (Llanera)",
+    "price": 16.99,
+    "ingredients": "Torta de maíz tierno, queso de mano, y combinación de carne mechada y pernil.",
+    "category": "Cachapas",
+    "description": "El festival de sabores criollos en una sola cachapa.",
+    "image_url": "https://example.com/images/cachapa_mixta.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Hamburguesa Veggie (Lentejas)",
+    "price": 12.99,
+    "ingredients": "Patty de lentejas y vegetales, aguacate, brotes frescos y aderezo de mostaza y miel.",
+    "category": "Hamburguesas",
+    "description": "La opción a base de plantas con gran sabor y textura.",
+    "image_url": "https://example.com/images/hamburguesa_veggie.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Pizza Cuatro Quesos (Mediana)",
+    "price": 15.99,
+    "ingredients": "Mozzarella, provolone, parmesano y queso azul, con un toque de orégano.",
+    "category": "Pizzas",
+    "description": "Intensidad y cremosidad. Para los amantes del queso.",
+    "image_url": "https://example.com/images/pizza_cuatro_quesos.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Cachapa de Pabellón",
+    "price": 17.50,
+    "ingredients": "Torta de maíz, queso de mano, carne mechada, frijoles negros y tajadas de plátano maduro.",
+    "category": "Cachapas",
+    "description": "El plato nacional venezolano en formato de cachapa.",
+    "image_url": "https://example.com/images/cachapa_pabellon.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Hamburguesa Mexicana (Picante)",
+    "price": 13.50,
+    "ingredients": "200g de carne, queso pepper jack, jalapeños encurtidos, guacamole y pico de gallo.",
+    "category": "Hamburguesas",
+    "description": "Un toque picante y fresco con sabor a México.",
+    "image_url": "https://example.com/images/hamburguesa_mexicana.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Tostón Relleno de Pollo",
+    "price": 11.99,
+    "ingredients": "Dos láminas de plátano macho verde frito (tostones) rellenas de pollo mechado, queso y salsa tártara.",
+    "category": "Especialidades",
+    "description": "Un sándwich caribeño y crujiente hecho con plátano y relleno sabroso.",
+    "image_url": "https://example.com/images/toston_pollo.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Pizza de Champiñones y Jamón (Personal)",
+    "price": 9.50,
+    "ingredients": "Base individual, salsa, mozzarella, champiñones frescos y jamón.",
+    "category": "Pizzas",
+    "description": "Tamaño personal para un almuerzo rápido y satisfactorio.",
+    "image_url": "https://example.com/images/pizza_personal.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Ensalada César con Pollo Grillado",
+    "price": 10.50,
+    "ingredients": "Lechuga romana, crutones, queso parmesano, aderezo César cremoso y pechuga de pollo a la parrilla.",
+    "category": "Ensaladas / Plato Principal",
+    "description": "Una opción fresca y proteica para el almuerzo.",
+    "image_url": "https://example.com/images/ensalada_cesar.jpg"
+  }
+]
